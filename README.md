@@ -25,17 +25,25 @@
 ```text
 multivariate-ts-anomaly-detection/
 │
-├── notebooks/                  # Jupyter-блокноты с экспериментами
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_stl_decomposition.ipynb
-│   ├── 03_wavelet_transform.ipynb
-│   ├── 04_rocket_features.ipynb
-│   ├── 05_catch22_features.ipynb
-│   ├── 06_anomaly_detection.ipynb
-│   └── 07_experiments_comparison.ipynb
+├── notebooks/                         # Jupyter-блокноты
+│   │
+│   ├── 01_data_exploration.ipynb      # Первичный анализ данных (Выполнено)
+│   ├── 02_decomposition.ipynb         # Исследуем декомпозицию и способы определения параметров
+│   ├── 03_baseline_isolation_forest.ipynb # Получаем результат без декомпозиции
+│   ├── 04_decomposition_isolation_forest.ipynb # Реализуем и проверяем автоматизированную обработку с декомпозицией
+│   ├── 05_wavelet_transform.ipynb     # Вейвлет-преобразование
+│   ├── 06_rocket_features.ipynb       # ROCKET / MiniRocket
+│   ├── 07_catch22_features.ipynb      # Catch22
+│   ├── 08_anomaly_detection.ipynb     # Эксперименты с детекторами
+│   └── 09_experiments_comparison.ipynb # Сравнение результатов
 │
 ├── src/                        # Исходный код проекта
-│
+├── data_loader.py
+│   ├── preprocessing.py
+│   ├── decomposition.py
+│   ├── feature_extraction.py
+│   └── anomaly_detection.py
+|
 ├── datasets/                   # Наборы данных (не хранятся в Git)
 │
 ├── results/                    # Результаты экспериментов
@@ -44,6 +52,8 @@ multivariate-ts-anomaly-detection/
 │
 ├── .gitignore                  # Исключения для Git
 │
+├── .python-version             # Используемая версия Python
+|
 └── README.md                   # Описание проекта
 ```
 
@@ -52,3 +62,17 @@ multivariate-ts-anomaly-detection/
 Датасеты не включаются в репозиторий и хранятся локально в директории `datasets/`.
 
 - [SMD (Server Machine Dataset)](https://github.com/NetManAIOps/OmniAnomaly) — набор многомерных временных рядов с показателями работы серверных машин и разметкой аномалий.
+
+
+## Установка
+
+```bash
+py -3.12 -m venv .venv # Установка виртуального окружения
+
+.\.venv\Scripts\python.exe -m pip install --upgrade pip # Обновление pip
+
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt # Установка используемых версий библиотек
+
+.\.venv\Scripts\python.exe -m ipykernel install --user --name mvts-env --display-name "Python 3.12 (MVTS)" # Регистрируем окружение в Jupyter
+
+.\.venv\Scripts\python.exe -m jupyter notebook # Запуск ноутбука
