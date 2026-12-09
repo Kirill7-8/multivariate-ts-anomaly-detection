@@ -38,7 +38,7 @@ multivariate-ts-anomaly-detection/
 │   └── 09_experiments_comparison.ipynb # Сравнение результатов
 │
 ├── src/                        # Исходный код проекта
-├── data_loader.py
+│   \├── data_loader.py
 │   ├── preprocessing.py
 │   ├── decomposition.py
 │   ├── feature_extraction.py
