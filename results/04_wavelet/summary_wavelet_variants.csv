@@ -1,0 +1,3 @@
+threshold_mode,k_mad,q,F1_mean,PA_F1_mean,AP_mean,pred_pct_mean,true_anom_pct_mean
+mad,16.0,,0.269,0.343,0.415,12.58,4.212
+quantile,,0.92,0.279,0.423,0.415,9.893,4.212

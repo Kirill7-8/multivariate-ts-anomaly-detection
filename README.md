@@ -35,7 +35,7 @@ multivariate-ts-anomaly-detection/
 │   ├── 07_anomaly_detection.ipynb     # Эксперименты с детекторами
 │   └── 08_experiments_comparison.ipynb # Сравнение результатов
 │
-├── src/                        # Исходный код проекта
+├── src/                        # Исходный код проекта (пока пусто)
 │   ├── data_loader.py
 │   ├── preprocessing.py
 │   ├── decomposition.py
@@ -74,3 +74,11 @@ py -3.12 -m venv .venv # Установка виртуального окруж�
 .\.venv\Scripts\python.exe -m ipykernel install --user --name mvts-env --display-name "Python 3.12 (MVTS)" # Регистрируем окружение в Jupyter
 
 .\.venv\Scripts\python.exe -m jupyter notebook # Запуск ноутбука
+
+```
+## Ближайшие задачи
+- Заменить MAD в ноутбуках 03, 04 на двухступенчатый (он быстрее работает по идее)
+
+- услышать правки по вейвлет преобразованиям
+
+- Перенести функции загрузки данных и метрики в отдельные файлы в папке src, соответственно удалить их из ноутбуков
