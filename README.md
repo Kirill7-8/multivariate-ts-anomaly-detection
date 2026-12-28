@@ -27,9 +27,9 @@ multivariate-ts-anomaly-detection/
 ├── notebooks/                         # Jupyter-блокноты
 │   │
 │   ├── 01_data_exploration.ipynb      # Первичный анализ данных (Выполнено)
-│   ├── 02_baseline_detectors          # Получаем результат на готовых алгоритмах: Isolation Forest, LOF, kNN
-│   ├── 03_decomposition.ipynb.ipynb   # Исследуем декомпозицию и способы определения параметров
-│   ├── 04_wavelet_transform.ipynb     # Вейвлет-преобразование
+│   ├── 02_baseline_detectors          # Получаем результат на готовых алгоритмах: Isolation Forest, LOF, kNN (Выполнено)
+│   ├── 03_decomposition.ipynb.ipynb   # Исследуем декомпозицию и способы определения параметров (Выполнено)
+│   ├── 04_wavelet_transform.ipynb     # Вейвлет-преобразование (в процессе)
 │   ├── 05_rocket_features.ipynb       # ROCKET / MiniRocket
 │   ├── 06_catch22_features.ipynb      # Catch22
 │   ├── 07_anomaly_detection.ipynb     # Эксперименты с детекторами
